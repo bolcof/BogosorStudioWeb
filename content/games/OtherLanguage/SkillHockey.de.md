@@ -43,6 +43,8 @@ Nutze Pucks, die sich teilen, verschwinden oder krümmen, um den Gegner K.O. zu 
 
 ## Pläne
 
+- 20. Feb. 2027: Teilnahme an [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) als Aussteller geplant
+
 - Veröffentlichung: TBA
 
 ## Aktivitäten

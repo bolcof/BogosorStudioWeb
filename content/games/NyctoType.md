@@ -60,6 +60,8 @@
 
 ## 今後の予定
 
+- 2027.02.20 [東京ゲームダンジョン15](https://tokyogamedungeon.com/) 出展予定
+
 ## 活動記録
 
 - 2026.09 [Steam](https://store.steampowered.com/app/3968600/NyctoType/) 体験版公開

@@ -42,6 +42,8 @@ Wer viele hochwertige Steine auf einmal umdreht, kann selbst ein fast verlorenes
 
 ## Pläne
 
+- 20. Feb. 2027: Teilnahme an [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) als Aussteller geplant
+
 - Veröffentlichung: TBA
 
 ## Aktivitäten

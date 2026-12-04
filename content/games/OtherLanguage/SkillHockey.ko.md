@@ -43,6 +43,8 @@
 
 ## 향후 예정
 
+- 2027년 2월 20일: [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 출전 예정
+
 - 출시일: 미정
 
 ## 활동 기록

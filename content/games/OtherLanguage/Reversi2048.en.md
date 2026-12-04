@@ -62,6 +62,8 @@ It is not just about winning or losing. Keep playing to see how far you can push
 
 ## Plans
 
+- Feb 20, 2027: Exhibiting at [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/)
+
 - Release date: TBA
 
 ## History

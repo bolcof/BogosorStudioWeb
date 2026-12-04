@@ -43,6 +43,8 @@ Reversi에 새로운 규칙 하나를 더한 새로운 감각의 보드게임.
 
 ## 향후 예정
 
+- 2027년 2월 20일: [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 출전 예정
+
 - 출시 예정: 미정
 
 ## 활동 기록

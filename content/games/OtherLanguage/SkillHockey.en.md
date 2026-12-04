@@ -43,6 +43,8 @@ Use splitting, vanishing, and curving pucks to K.O. your opponent!
 
 ## Plans
 
+- Feb 20, 2027: Exhibiting at [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/)
+
 - Release date: TBA
 
 ## History

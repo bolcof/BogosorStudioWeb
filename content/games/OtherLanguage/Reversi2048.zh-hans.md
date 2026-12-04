@@ -43,6 +43,8 @@
 
 ## 后续计划
 
+- 2027年2月20日: 预定于 [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 展出
+
 - 发售日期：未定
 
 ## 活动记录

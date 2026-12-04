@@ -59,6 +59,8 @@
 
 ## 향후 예정
 
+- 2027년 2월 20일: [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 출전 예정
+
 ## 활동 기록
 
 - 2026년 9월: [Steam](https://store.steampowered.com/app/3968600/NyctoType/) 체험판 공개

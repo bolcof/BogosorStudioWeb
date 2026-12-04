@@ -59,6 +59,8 @@ Fast typing alone is not enough. Fight while thinking about when and which actio
 
 ## Plans
 
+- Feb 20, 2027: Exhibiting at [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/)
+
 ## History
 
 - Sep 2026: Demo released on [Steam](https://store.steampowered.com/app/3968600/NyctoType/)

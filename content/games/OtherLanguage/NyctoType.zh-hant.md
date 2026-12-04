@@ -59,6 +59,8 @@
 
 ## 後續計畫
 
+- 2027年2月20日: 預定於 [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 展出
+
 ## 活動記錄
 
 - 2026年9月: 於 [Steam](https://store.steampowered.com/app/3968600/NyctoType/) 公開體驗版
