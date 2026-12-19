@@ -60,6 +60,7 @@
 
 ## 今後の予定
 
+- 2027.01.22-24 [東京eスポーツフェスタ2027](https://tokyoesportsfesta.jp/creator_contest/) ファイナリストブースに試遊出展予定
 - 2027.02.20 [東京ゲームダンジョン15](https://tokyogamedungeon.com/) 出展予定
 
 ## 活動記録

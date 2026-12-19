@@ -59,6 +59,7 @@ Schnelles Tippen allein reicht nicht. Entscheide im Kampf, wann du welche Aktion
 
 ## Pläne
 
+- 22.-24. Jan. 2027: Spielbare Demo am Finalistenstand der [Tokyo esports Festa 2027](https://tokyoesportsfesta.jp/creator_contest/)
 - 20. Feb. 2027: Teilnahme an [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) als Aussteller geplant
 
 ## Aktivitäten

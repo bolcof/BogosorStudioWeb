@@ -59,6 +59,7 @@ Fast typing alone is not enough. Fight while thinking about when and which actio
 
 ## Plans
 
+- Jan 22-24, 2027: Playable demo at the finalists’ booth at [Tokyo esports Festa 2027](https://tokyoesportsfesta.jp/creator_contest/)
 - Feb 20, 2027: Exhibiting at [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/)
 
 ## History

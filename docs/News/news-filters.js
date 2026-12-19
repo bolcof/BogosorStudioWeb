@@ -3,7 +3,10 @@
   const filters = document.querySelector('.news-filters');
   if (!filters) return;
   const groups = ['work', 'category'];
-  const choices = Object.fromEntries(groups.map(group => [group, new Map(cards.map(card => [card.dataset[group], card.dataset[`${group}Label`]]))]));
+  const choices = Object.fromEntries(groups.map(group => [group, new Map(
+    [...document.querySelectorAll(`.archive-card [data-tag-kind="${group}"]`)].map(link =>
+      [new URL(link.href).searchParams.get(group), link.textContent.trim()])
+  )]));
   const selected = { work: '', category: '' };
   const count = document.querySelector('#news-count');
   const clear = document.querySelector('#clear-filters');
@@ -12,7 +15,7 @@
   function render() {
     let visible = 0;
     for (const card of cards) {
-      card.hidden = !groups.every(group => !selected[group] || card.dataset[group] === selected[group]);
+      card.hidden = !groups.every(group => !selected[group] || card.dataset[group].split(' ').includes(selected[group]));
       if (!card.hidden) visible++;
     }
     for (const button of filters.querySelectorAll('[data-filter]')) {

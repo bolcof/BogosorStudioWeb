@@ -59,6 +59,7 @@
 
 ## 后续计划
 
+- 2027年1月22日至24日: 将在 [Tokyo esports Festa 2027](https://tokyoesportsfesta.jp/creator_contest/) 决赛作品展区提供试玩
 - 2027年2月20日: 预定于 [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 展出
 
 ## 活动记录

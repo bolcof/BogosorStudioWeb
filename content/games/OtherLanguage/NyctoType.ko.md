@@ -59,6 +59,7 @@
 
 ## 향후 예정
 
+- 2027년 1월 22-24일: [Tokyo esports Festa 2027](https://tokyoesportsfesta.jp/creator_contest/) 결선 진출작 부스에서 시연 예정
 - 2027년 2월 20일: [Tokyo Game Dungeon 15](https://tokyogamedungeon.com/) 출전 예정
 
 ## 활동 기록
